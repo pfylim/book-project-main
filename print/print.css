@@ -1,0 +1,60 @@
+@page {
+  size: 8.5in 11in;
+  margin: 0.9in 0.8in 0.95in 1.0in;
+  @bottom-left { content: none; }
+  @top-left { content: "Grammar as Style"; font-family: 'Noto Serif', serif; font-size: 8pt; letter-spacing: 0.08em; color: #666; }
+}
+@page :right {
+  margin: 0.9in 1.0in 0.95in 0.8in;
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+  @top-left { content: none; }
+  @top-right { content: string(chapter); font-family: 'Noto Serif', serif; font-size: 8pt; letter-spacing: 0.08em; color: #666; }
+}
+@page :blank { @bottom-left { content: none; } @bottom-right { content: none; } @top-left { content: none; } @top-right { content: none; } }
+@page :first { @top-left { content: none; } @bottom-left { content: none; } }
+body { font-family: 'Noto Serif', serif; font-size: 11pt; line-height: 1.6; color: #111; }
+.titlepage { text-align: center; margin-top: 2.2in; page-break-after: always; }
+.tp-title { font-size: 30pt; font-weight: 700; letter-spacing: 0.01em; }
+.tp-subtitle { font-size: 17pt; font-style: italic; margin-top: 10pt; color: #333; }
+.tp-rule { border-top: 1.2pt solid #333; width: 2.2in; margin: 34pt auto; }
+.tp-authors { font-size: 14pt; line-height: 1.7; }
+.tp-edition { margin-top: 1.6in; font-size: 11pt; letter-spacing: 0.22em; text-transform: uppercase; color: #444; }
+.copyright { font-size: 9.5pt; line-height: 1.55; margin-top: 3.2in; page-break-after: always; }
+.copyright p { text-align: left; margin-bottom: 8pt; }
+h1 { string-set: chapter content(); font-family: 'Noto Serif', serif; font-weight: 700; font-size: 19pt; line-height: 1.25; margin: 0.3in 0 0.22in; page-break-before: always; page-break-after: avoid; }
+h1.chapter { page-break-before: always; }
+h2 { font-family: 'Noto Serif', serif; font-weight: 700; font-size: 13.5pt; margin: 18pt 0 6pt; page-break-after: avoid; }
+h3 { font-family: 'Noto Serif', serif; font-weight: 700; font-size: 11.5pt; margin: 14pt 0 4pt; page-break-after: avoid; }
+p { margin: 0 0 7pt; text-align: justify; hyphens: auto; }
+blockquote { margin: 8pt 16pt; font-size: 0.96em; border-left: none; }
+table { border-collapse: collapse; margin: 10pt 0; font-size: 9pt; width: 100%; }
+th, td { border: 0.5pt solid #999; padding: 3pt 5pt; vertical-align: top; text-align: left; }
+ul, ol { margin: 4pt 0 8pt 16pt; padding: 0; }
+li { margin: 2pt 0; }
+hr { border: none; border-top: 0.5pt solid #bbb; margin: 12pt 0; }
+code { font-family: 'Liberation Mono', monospace; font-size: 8.5pt; }
+pre { font-family: 'Liberation Mono', monospace; font-size: 8.5pt; line-height: 1.45; margin: 8pt 0; white-space: pre-wrap; }
+a { color: inherit; text-decoration: none; }
+/* Contents page numbers */
+#contents + ul li a::after, #contents + ul li li a::after { content: leader('. ') target-counter(attr(href), page); }
+
+h1 { page-break-before: always; }
+h1#contents { page-break-before: always; }
+h2.key { page-break-before: always; }
+@page :first { @top-left { content: none; } @top-right { content: none; } @bottom-right { content: none; } @bottom-left { content: none; } }
+h1#contents ~ ul { font-size: 10pt; }
+.front { page: front; }
+.main { page: main; }
+html { counter-reset: folioR 0 folioA 0; }
+@page front { counter-increment: folioR 1; }
+@page main { counter-increment: folioA 1; }
+@page front:left { @bottom-left { content: counter(folioR, lower-roman); font-family: 'Noto Serif', serif; font-size: 9.5pt; color: #444; } @bottom-right { content: none; } }
+@page front:right { @bottom-right { content: counter(folioR, lower-roman); font-family: 'Noto Serif', serif; font-size: 9.5pt; color: #444; } @bottom-left { content: none; } }
+@page main:left { @bottom-left { content: counter(folioA); font-family: 'Noto Serif', serif; font-size: 9.5pt; color: #444; } @bottom-right { content: none; } }
+@page main:right { @bottom-right { content: counter(folioA); font-family: 'Noto Serif', serif; font-size: 9.5pt; color: #444; } @bottom-left { content: none; } }
+@page front:first { @bottom-left { content: none; } @bottom-right { content: none; } @top-left { content: none; } @top-right { content: none; } }
+/* Main book: STYLE_GUIDE §5 — the copyright page is a display page:
+   counted in the roman sequence but prints no folio and no running head. */
+.copyright { page: frontnf; }
+@page frontnf { counter-increment: folioR 1; margin: 0.9in 0.8in 0.95in 1.0in; @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
