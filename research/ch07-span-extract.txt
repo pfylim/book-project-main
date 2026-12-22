@@ -1,0 +1,553 @@
+# Chapter 7: Conjunctions and Coordination
+
+> Beside that there are conjunctions, and a conjunction is not varied but it has a force that need not make any one feel that they are dull. Conjunctions have made themselves live by their work. They work and as they work they live and even when they do not work and in these days they do not always live by work still nevertheless they do live.
+>
+> —Gertrude Stein, *Lectures in America*, p. 213.
+
+Gertrude Stein’s tribute enacts its own argument. Built almost entirely out of the plainest structural words in English—*and, but, as, even when, still, nevertheless*—her passage has propulsion, wit, and cadence precisely because conjunctions do far more than bolt grammatical units together. They set the pace of thought, signal how ideas stand in relation to one another, and determine whether a sentence rushes, hesitates, balances, or comes to rest.
+
+In traditional grammar, the label *conjunction* covers two distinct classes: **coordinating conjunctions** and **subordinating conjunctions**. In this chapter, the term *conjunction* is reserved for the coordinating group—the familiar seven words *and, but, for, or, nor, yet,* and *so*—along with two closely related classes of connectors that participate in coordinate patterns. Words such as *although, as, since, when,* and *because* belong to a different syntactic system, **subordination**, and are examined in Chapter 8.
+
+The chapter moves from specific grammatical tools to the broader stylistic principle they serve:
+
+1. **Coordinating conjunctions**—their standard use (*syndeton*), deliberate omission (*asyndeton*), and deliberate multiplication (*polysyndeton*), including items in series;
+2. **Correlative conjunctions**—paired coordinators such as *both . . . and*, *not (only) . . . but (also)*, *either . . . or*, and *neither . . . nor*;
+3. **Conjunctive adverbs (linking adverbials)**—mobile sentence connectors such as *however, therefore, besides,* and *indeed*; and
+4. **Coordination as a stylistic mode**—the interplay between grammatical parity and logical meaning, the spectrum from loose oral flow to formal symmetry, and the distinctive role of coordination in literary endings.
+
+### Coordinators, Subordinators, and Sentence Architecture
+
+Although English handbooks routinely group *and, but, for, or, nor, yet,* and *so* together as a uniform set, modern linguistics recognizes that they do not all behave identically. Four are **core coordinators** capable of linking words, phrases, or clauses; three are **marginal coordinators** with narrower syntactic range or partly adverbial behavior.
+
+| Coordinator | Status          | Primary Logical Relations                        | Key Syntactic Behavior                                                                          |
+|:------------|:----------------|:-------------------------------------------------|:------------------------------------------------------------------------------------------------|
+| **and**     | Core            | Addition, sequence, consequence, intensification | Links words, phrases, or clauses; can connect more than two items.                              |
+| **or**      | Core            | Alternation, choice, negative condition          | Links words, phrases, or clauses; can connect more than two items.                              |
+| **but**     | Core            | Contrast, exception, frustrated expectation      | Typically links two items (words, phrases, or clauses).                                         |
+| **nor**     | Core (negative) | Continued negation                               | Links phrases or clauses; triggers subject–auxiliary inversion in clauses (*nor did he leave*). |
+| **for**     | Marginal        | Reason, explanation, justification               | Links **independent clauses only**; cannot link words or phrases (*\*cold for winter*).         |
+| **yet**     | Marginal        | Concession, unexpected contrast                  | Shares adverbial traits; can follow another coordinator (*and yet*).                            |
+| **so**      | Marginal        | Result, inference, conclusion                    | Links clauses; shares adverbial traits and can follow *and* (*and so*).                         |
+
+Students are sometimes puzzled that *for* belongs in this chapter while *because*—nearly identical in meaning—is saved for Chapter 8. The difference is **syntactic, not lexical**, and a simple **fronting test** exposes it immediately:
+
+* **Subordinator (*because*):** *Because* the storm broke early, we cancelled the crossing. *(Grammatical: the dependent clause can open the sentence before its main clause.)*
+* **Coordinator (*for*):** *\*For* the storm broke early, we cancelled the crossing. *(Ungrammatical: a coordinate clause cannot be fronted ahead of the clause it explains.)*
+
+Notice that this fronting restriction is quite different from beginning a **separate sentence** with a coordinating conjunction. Skilled writers routinely open a sentence with *And, But, Yet,* or *So* to link it cleanly to what came before—achieving cohesion without piling every clause into a single sprawling sentence. Consider the closing sentence of F. Scott Fitzgerald’s *The Great Gatsby*, where an initial *So* gathers an entire novel’s weight into one sweeping inference:
+
+> *So* we beat on, boats against the current, borne back ceaselessly into the past.
+>
+> —F. Scott Fitzgerald, *The Great Gatsby* (1925), closing line.
+
+No subordinator could replace that *So*, and no grammatical rule forbids it. In sentence-initial position, a coordinator links backward across the period to the preceding discourse; it does not make its own clause dependent.
+
+These syntactic distinctions underlie the traditional classification of sentence types. Coordinating conjunctions joining independent clauses produce **compound sentences**; subordinators and relative words introducing dependent clauses produce **complex sentences**. The traditional label **simple sentence** (a sentence with only one clause) is a notorious misnomer: a single independent clause can be expanded with appositives, participial phrases, absolutes, and layered prepositional modifiers into prose of extraordinary intricacy and grace.
+
+At the level of style, placing clauses side by side as grammatical equals—whether linked by coordinators or set next to one another with no connector at all—is called **parataxis** (from Greek *para*, "beside," + *taxis*, "arrangement"). Parataxis contrasts with **hypotaxis** (*hypo*, "under"), the arrangement of ideas into main and subordinate tiers. Chapter 7 explores the art of parataxis; Chapter 8 turns to hypotaxis.
+
+---
+
+## 1. Coordinating Conjunctions: Syndeton, Asyndeton, and Polysyndeton
+
+Every coordinate structure presents a writer with three basic choices regarding connectors:
+
+1. **Syndeton** (standard connection): placing a conjunction where grammar expects it, typically before the final coordinated element (`A and B`; `A, B, and C`).
+2. **Asyndeton** (omission): stripping away conjunctions altogether so that clauses or phrases collide directly (`A, B`; `A, B, C`).
+3. **Polysyndeton** (multiplication): repeating a conjunction between every pair of elements (`A and B and C`).
+
+Far from being mechanical alternatives, these three patterns govern tempo, rhythm, and emotional temperature.
+
+### 1.1 Loose Compound Coordination
+
+The most common conjunction, *and*, is capable of stringing independent clauses together in a loose, additive sequence. Because *and* declines to rank one observation above another, this kind of compound sentence is usually ill-suited to analytical prose that requires precise logical qualification—but in narrative prose, it can capture the raw, unedited flow of perception or time.
+
+Compare how two writers use the very same loose *and*-chain to produce opposite atmospheres:
+
+> There was a crowd of kids watching the car, *and* the square was hot, *and* the trees were green, *and* the flags hung on their staffs, *and* it was good to get out of the sun *and* under the shade of the arcade that runs all the way around the square.
+>
+> —Ernest Hemingway, *The Sun Also Rises*, p. 94.
+
+> She had so little washing to do now that she was all alone, *and* she had got up earlier than usual to get it done, *and* she had got it done earlier than usual *and* then she had hung it out, *and* then . . .
+>
+> —W. S. Merwin, "Ethel’s Story," *The New Yorker*, July 25, 1970, p. 31.
+
+In Hemingway, each *and* registers a fresh sensory impression—crowd, heat, green trees, hanging flags, welcome shade—moving the eye smoothly across a sunlit Spanish plaza with quiet pleasure. In Merwin, the same additive machinery creates the exact reverse: coupled with flat repetition (*earlier than usual . . . earlier than usual*, *and then . . . and then*), the conjunctions measure out empty hours stretching ahead with nothing to fill them. The grammar is nearly identical; the diction and cadence turn openness into desolation.
+
+### 1.2 Asyndeton: The Deliberate Omission of Conjunctions
+
+A writer can push parataxis one step further, dispensing even with the loose *and* and placing independent clauses directly against each other with nothing between them but a comma. In classical rhetoric, this omission of conjunctions is called **asyndeton**.
+
+Here, stylistics collides head-on with prescriptive handbooks. Composition textbooks rightly warn students against two unintentional errors: the **fused sentence** (running two independent clauses together with no punctuation at all) and the **comma splice** (joining two independent clauses with only a comma). Yet what looks like an error in careless prose becomes a deliberate, time-honored rhetorical figure—**asyndetic parataxis**—when controlled by brevity, rhythm, and parallel design.
+
+Charles Dickens opened one of the most famous novels in English with a cascade of deliberate comma splices:
+
+> It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness . . .
+>
+> —Charles Dickens, *A Tale of Two Cities* (1859), opening lines.
+
+Replacing Dickens’s commas with semicolons would stall the pendulum swing; inserting *and* or *but* would muffle the clash of opposites. When independent clauses are brief, tightly structured, and immediately linked in sense, minimal utterance invites minimal punctuation:
+
+> The streets were empty, the slates shone purple.
+>
+> —Sean O’Faolain, *I Remember! I Remember!*, p. 18.
+
+> "You give me calm, I give you happiness."
+>
+> —Angus Wilson, *The Middle Age of Mrs. Eliot*, p. 434.
+
+> The highest good exists, it is unified, it is perfect, it is God.
+>
+> —Irwin Edman, "Introduction," *The Consolation of Philosophy*, p. xiv.
+
+Notice the distinct work each comma performs. O’Faolain pairs two bare perceptual clauses so that emptiness and purple sheen register as a single visual moment. Wilson uses exact grammatical symmetry (*You give me X, I give you Y*) to express emotional reciprocity. Edman builds a four-step metaphysical crescendo: stripping away connectors accelerates the cadence from existence to unity to perfection to the climactic noun *God*.
+
+#### When Asyndetic Clauses Fail
+
+Asyndetic parataxis is unforgiving. Its success depends on short, crisp clauses or unmistakable rhythmic parallelism. When the clauses grow long, abstract, and syntactically uneven—especially in expository or critical prose—joining them with a bare comma stops feeling intentional and reads like an ordinary comma splice:
+
+> The fifth book is not altogether a success, perhaps it is not altogether a unified conception. The justice of Isis Church and of the shore where Artegall refutes the giant is not a felt reality throughout the narrative, the potentialities existing in the key passages are not fully exploited elsewhere.
+>
+> —Kathleen Williams, *Spenser’s World of Glass*, p. 188.
+
+Look closely at the second sentence. Both clauses are heavily modified, discursive, and analytical; neither mirrors the cadence of the other. By the time the reader reaches the comma after *narrative*, the first clause’s shape has faded, so the splice merely blurs the logical relationship (is the second clause a cause, an elaboration, or a restatement of the first?). A semicolon, a period, or an explicit connector would sharpen the argument immediately.
+
+#### The Expressive Range of Asyndetic Parataxis
+
+When writers *do* match clause length and rhythm to their subject, asyndeton proves remarkably versatile. It is frequently **mimetic**—its stripped-down syntax mirrors the movement or emotional texture of the event it describes.
+
+* **Sudden intrusion and urgency.** Omitting the conjunction eliminates the cushion between cause and reaction, jarring the reader as abruptly as the character:
+
+  > Footsteps outside the door jar me from my reverie, I hear white men’s voices.
+  >
+  > —William Styron, *The Confessions of Nat Turner*, p. 426.
+
+  > Then he was up again, running faster than ever, then the dogs were gaining on him again.
+  >
+  > —George Orwell, *Animal Farm*, p. 58.
+
+  In Styron, the comma snaps the narrator out of inward reflection into instant physical danger. In Orwell, the repeated *then* across bare commas captures the breathless panic of pursuit.
+
+* **Automatic sequence and stark compression.** Three crisp clauses can make events feel either mechanically triggered or chillingly swift:
+
+  > They snipped the ribbon in 1915, they popped the cork, Miami Beach was born.
+  >
+  > —Norman Mailer, *Miami and the Siege of Chicago*, p. 11.
+
+  > The last screw came out, the whole lock case slid down, freeing the bolt.
+  >
+  > —David Wagoner, *The Escape Artist*, p. 244.
+
+  > His father died, his mother died, there was no money left.
+  >
+  > —Iris Murdoch, *Bruno’s Dream*, p. 19.
+
+  Mailer’s brisk triad satirizes instant commercial mythmaking; Wagoner’s syntax glides forward as smoothly as the oiled mechanism it describes; Murdoch strips bereavement and ruin down to three unembellished blows, refusing every ounce of melodrama.
+
+* **Deadpan monotony.** Because parataxis refuses to elevate any single detail, it can just as easily flatten experience into uneventfulness:
+
+  > . . . but nothing ever happened. The waiters had been polite, the drinkers had been polite, the streets were quiet.
+  >
+  > —Norman Mailer, *An American Dream*, p. 190.
+
+  The identical grammatical weight of the three clauses—waiters polite, drinkers polite, streets quiet—enacts the narrator’s numb anticlimax.
+
+* **Unforced ease.** Asyndeton is not inherently hurried or harsh. Paired with soft diction and unhurried phrasing, it can produce a drifting, elegiac relaxation:
+
+  > Everyone was beautiful, and gentle, everyone was poor, no one was smart. On summer evenings they danced in the half-light, and when they were tired of dancing they lay down in the forest, on the beach, on mattresses, on the bare floor.
+  >
+  > —Stephen Spender, "September Journal," *The Partisan Reader*, ed. William Phillips and Philip Rahv, p. 397.
+
+  Here, the first sentence links three short clauses without conjunctions, while the second trails off into four asyndetic prepositional phrases (*in the forest, on the beach, on mattresses, on the bare floor*), letting the sentence come to rest wherever fatigue overtakes the dancers.
+
+#### Asyndeton Beyond Full Clauses
+
+Asyndeton operates just as powerfully at the level of compound predicates and paired phrases, where it avoids comma-splice disputes altogether:
+
+> He ignored this, went doggedly on.
+>
+> —J. B. Priestley, *The Shapes of Sleep*, p. 214.
+
+> It is a myth, the city, the rooms and windows, the steam-spitting streets; for anyone, everyone a different myth, an idol-head with traffic-light eyes winking *a tender green, a cynical red*.
+>
+> —Truman Capote, "New York," *Local Color*, p. 13.
+
+> For all of these are translations into the visible of feelings else blind and inarticulate; and they are translations made *with singular accuracy, with singularly little loss*.
+>
+> —C. S. Lewis, *The Allegory of Love*, p. 312.
+
+Dropping *and* between Priestley’s two verbs (*ignored . . . , went*) makes the character’s stubborn persistence audible in the clipped pause. Capote’s asyndetic noun phrases (*a tender green, a cynical red*) blink cleanly from one color to the other without an intervening word. Lewis’s paired prepositional phrases achieve classical poise, the repeated *singular/singularly* locking the two halves into crisp scholarly balance.
+
+### 1.3 Items in Series: Standard, Asyndetic, and Polysyndetic
+
+The choice among syndeton, asyndeton, and polysyndeton becomes especially transparent in a **series**—three or more grammatically parallel elements placed in sequence. Contrary to a common assumption, omitting conjunctions and repeating them do *not* produce the same effect. Rather, they pull in opposite rhythmic directions:
+
+| Series Type             | Pattern         | Rhythmic Effect                                                | Characteristic Stylistic Force                                                                       |
+|:------------------------|:----------------|:---------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+| **Standard (Syndetic)** | `A, B, and C`   | Balanced, neutral; the final *and* signals closure.            | Unmarked clarity; treats the items as a completed, tidy group.                                       |
+| **Asyndetic**           | `A, B, C`       | Brisk, compressed, abrupt; no warning that the list is ending. | Stark emphasis, speed, finality—or the unsettling impression that the list could go on indefinitely. |
+| **Polysyndetic**        | `A and B and C` | Deliberate, measured, cumulative; pauses on every boundary.    | Individual weight for each item; abundance, solemnity, profusion, or breathless wonder.              |
+
+Compare a standard series with an asyndetic series treating almost identical subjects:
+
+> And almost every tale she had told him was a chronicle of *sickness, death, and sorrow*.
+>
+> —Thomas Wolfe, *You Can’t Go Home Again*, p. 46.
+
+> *Suffering, weakness, death* are not, in themselves, tragic; this is common knowledge.
+>
+> —Elizabeth Sewell, *The Human Metaphor*, p. 138.
+
+Wolfe’s standard series rises and falls with a familiar, melancholy cadence: the *and* prepares the ear for *sorrow* as a closing summary. Sewell removes the cushion. *Suffering, weakness, death* strikes with three stark, unsentimental beats, sharpening the intellectual edge of her argument.
+
+Now observe what happens when writers choose **polysyndeton**—repeating the conjunction before every item after the first:
+
+> In the kitchen they had *grits and grease and side meat and coffee* for breakfast.
+>
+> —Carson McCullers, *The Heart Is a Lonely Hunter*, p. 204.
+
+> It is his privilege to help man endure by lifting his heart, by reminding him of the *courage and honor and hope and pride and compassion and pity and sacrifice* which have been the glory of his past.
+>
+> —William Faulkner, "The Stockholm Address," *William Faulkner: Three Decades of Criticism*, ed. Frederick J. Hoffman and Olga W. Vickery, p. 348.
+
+In McCullers, every *and* sets another dish down on the table, capturing the heavy, homespun profusion of a Southern breakfast. In Faulkner’s Nobel Prize address, the same device scales up to liturgical majesty: refusing to rush the seven nouns into a brisk comma-separated list forces the listener to weigh each human virtue one by one.
+
+Polysyndeton is also a favorite device for separating multiple **appositive adjectives** (discussed further in Chapter 11) or freestanding descriptive triads, preventing adjectives from blurring into a single composite impression:
+
+> In the distance the houses were the houses in a Victorian print, *small and precisely drawn and quiet*; only one child a long way off.
+>
+> —Graham Greene, *The End of the Affair*, p. 27.
+
+> Polished *and* muscular *and* torsional.
+>
+> —Cormac McCarthy, *The Road* (2006), closing paragraph.
+
+Greene’s repeated *and* holds each visual quality suspended in stillness; McCarthy—describing vanished mountain brook trout in a three-adjective fragment—uses the same polysyndetic beat to make the reader feel gleam, weight, and coiled motion as three distinct physical sensations.
+
+Finally, writers frequently weave contrasting conjunctions (*and* alongside *but*) within short, sculpted sentences to manage rapid shifts in nuance:
+
+> But during his son’s time it fell less *and* less into use, *and* slowly *and* imperceptively it lost its jovial *but* stately masculinity. . . .
+>
+> —William Faulkner, *Sartoris*, p. 59.
+
+> Her face was worn *but* her hair was black, *and* her eyes *and* lips were pretty.
+>
+> —Bernard Malamud, "The Maid’s Shoes," *Idiots First*, p. 153.
+
+Malamud’s tiny sentence is a study in proportion: *but* pivots immediately from age (*worn*) to vitality (*black*), and the final pair of *and*s softly accumulates reassuring detail. All such patterns rely on **parallelism**—the expectation that coordinated elements will match in grammatical form. Yet skilled writers also know how to *break* that expectation deliberately, coordinating unlike grammatical or semantic elements for surprise or irony—a strategy explored in Chapter 14.
+
+---
+
+## 2. Correlative Conjunctions
+
+The core coordinators *and, but, or,* and *nor* frequently partner with **precoordinators**—*both, not (only), either,* and *neither*—to form **correlative conjunctions**. Syntactically, a correlative requires almost no structural upheaval: the coordinator stays between the joined elements, while the precoordinator stands ahead of the first element to announce the relationship in advance.
+
+| Correlative Pair                | Logical Function                                                       | Syntactic & Stylistic Notes                                                                        |
+|:--------------------------------|:-----------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------|
+| **both . . . and**              | Inclusive emphasis                                                     | Underlines that *two* elements apply together (rarely used for three or more).                     |
+| **not (only) . . . but (also)** | Corrective (*not . . . but*) or escalating (*not only . . . but also*) | Clauses opening with *not only* require **subject–auxiliary inversion** (*Not only were they...*). |
+| **either . . . or**             | Exclusive alternative                                                  | Forces a clear choice between bounded options.                                                     |
+| **neither . . . nor**           | Joint negation                                                         | Excludes both (or all) elements; clauses opening with *neither* or *nor* require inversion.        |
+
+### Placement, Parallelism, and Voice
+
+In formal edited prose, the precoordinator is placed immediately before the first of the two grammatically parallel units so that both branches mirror each other cleanly. Yet colloquial voice often lets the precoordinator float earlier in the clause. Compare Douglas Bush’s formal balance with William Faulkner’s vernacular cadence:
+
+> One might say *either* that Swinburne’s artistic maturity was attained very early, *or* that his development was prematurely arrested.
+>
+> —Douglas Bush, *Mythology and the Romantic Tradition in English Poetry*, p. 332.
+
+> He’s *either* got to send that diploma back, *or* get them fifty goats from somewhere.
+>
+> —William Faulkner, *The Hamlet*, p. 81.
+
+Bush anchors *either* and *or* directly before matching *that*-clauses, giving his critical judgment scholarly poise. Faulkner places *either* before *got to* instead of after it (*got to either send . . . or get . . .*)—a strict copyeditor might object, yet the shifted placement is exactly how a speaker talks when laying down an ultimatum.
+
+The corrective pair *not . . . but* is among the sharpest tools in English for antithesis, irony, and moral precision:
+
+> From now onwards Animal Farm would engage in trade with the neighboring farms: *not*, of course, for any commercial purpose, *but* simply in order to obtain certain materials which were urgently necessary.
+>
+> —George Orwell, *Animal Farm*, p. 66.
+
+> I have a dream that my four little children will one day live in a nation where they will *not* be judged by the color of their skin *but* by the content of their character.
+>
+> —Martin Luther King Jr., "I Have a Dream" (1963).
+
+> They were *neither* citadels *nor* churches, *but* frankly *and* beautifully office-buildings.
+>
+> —Sinclair Lewis, *Babbitt*, p. 5.
+
+Orwell uses *not . . . but* (sweetened by the oily aside *of course*) to expose political euphemism—denying an ugly motive only to smuggle it back in under cleaner phrasing. King strips the corrective pair down to parallel prepositional phrases (*by the color of their skin* / *by the content of their character*), turning syntax itself into moral clarity. Sinclair Lewis stacks two correlative movements together—dismissing romantic analogies with *neither . . . nor* before embracing modern commerce with *but* and an approving adverbial pair (*frankly and beautifully*).
+
+Correlatives can also be compressed through ellipsis or stretched into a suspenseful series by repeating the precoordinator:
+
+> He had *neither* companions *nor* friends, church *nor* creed.
+>
+> —James Joyce, "A Painful Case," *Dubliners*, p. 109.
+
+> The next year this became the dominant activity, or rather passivity, of my army career, *not* fighting, *not* marching, *but* this kind of night-time ricochet; for as it turned out I never got to the war.
+>
+> —John Knowles, *A Separate Peace*, p. 130.
+
+Joyce leaves the second *neither* understood before *church*, tightening four stark absences into a chill portrait of isolation. Knowles delays the resolution across two negated participles (*not fighting, not marching*) so that the deflated reality (*this kind of night-time ricochet*) lands with quiet irony.
+
+### Logical Suspension: How Correlatives Differ from Simple Coordinators
+
+The deepest rhetorical difference between a simple coordinating conjunction and a correlative is **expectation**. A simple conjunction connects backward or sideways; a correlative projects *forward*, placing the reader in logical suspension until its partner arrives. F. Scott Fitzgerald lets us see both systems working side by side inside a single sentence:
+
+> I have forgotten their names—Jacqueline, I think, *or* else Consuela, *or* Gloria *or* Judy *or* June, and their last names were *either* the melodious names of flowers and months *or* the sterner ones of the great American capitalists whose cousins, if pressed, they would confess themselves to be.
+>
+> —F. Scott Fitzgerald, *The Great Gatsby*, p. 63.
+
+The opening *or*-series (*Jacqueline . . . or else Consuela, or Gloria or Judy or June*) is purely additive and open-ended: you could strike *Judy* or add *Evelyn* without disturbing the grammar or logic. It mirrors Nick Carraway’s hazy, interchangeable memory of Gatsby’s party guests. Then the sentence snaps into focus with *either*. The moment the reader encounters *either the melodious names of flowers and months*, the thought is unmistakably incomplete—held in tension until *or the sterner ones of the great American capitalists* closes the circuit. The correlative replaces casual drift with sharp social taxonomy.
+
+Because a correlative locks two halves of a thought into an anticipated frame, it acts as a ready-made structural scaffold for long, heavily loaded sentences that might otherwise sprawl out of control:
+
+> *Not only* were the furnishings old, intrinsically unlovely, and clotted with memory and sentiment, *but* the room itself in past years had served as the arena for countless hockey and football (tackle as well as "touch") games, and there was scarcely a leg on any piece of furniture that wasn’t badly nicked or marred.
+>
+> —J. D. Salinger, *Franny and Zooey*, p. 122.
+
+Notice two grammatical levers working together here. First, opening the clause with *Not only* triggers **subject–auxiliary inversion** (*were the furnishings*, rather than *the furnishings were*), alerting the reader instantly that an emphatic escalation is underway. Second, that promised *but* keeps the reader oriented across three adjectives, a parenthetical aside, and a third tacked-on clause. Without *Not only . . . but*, the sentence would feel like a loose pile of complaints; with it, the clutter becomes deliberate comic design.
+
+---
+
+## 3. Conjunctive Adverbs (Linking Adverbials)
+
+A third group of connectives—traditionally called **conjunctive adverbs**, and in contemporary grammars often termed **linking adverbials** or **sentence connectors**—bridges the boundary between structural words and content words. They link independent clauses or sentences while simultaneously commenting on the logical relationship between them:
+
+* **Contrast and concession:** *however, nevertheless, nonetheless, still, instead, on the other hand*
+* **Addition and reinforcement:** *moreover, furthermore, besides, also, likewise, similarly*
+* **Cause and result:** *therefore, consequently, hence, thus, accordingly*
+* **Emphasis and confirmation:** *indeed, in fact*
+* **Sequence and alternative:** *then, meanwhile, otherwise*
+
+### Syntactic Mobility: The Defining Test
+
+What truly distinguishes a conjunctive adverb from a coordinating conjunction is **syntactic mobility**. A coordinating conjunction is locked at the boundary between the clauses it links (or at the very opening of a new sentence); a conjunctive adverb can move freely—to the start, the middle, or even the end of its clause.
+
+Watch how Muriel Spark’s sentence responds when we test *however* against *but*:
+
+> Miss Brodie, *however*, had already fastened on Mary Macgregor who was nearest to her.
+>
+> —Muriel Spark, *The Prime of Miss Jean Brodie*, p. 73.
+
+* **Initial conjunctive adverb:** *However*, Miss Brodie had already fastened on Mary Macgregor... *(Grammatical, though brisker and more formal.)*
+* **Medial conjunctive adverb (Spark’s choice):** Miss Brodie, *however*, had already fastened on Mary Macgregor... *(Grammatical; spotlights the subject first.)*
+* **Medial coordinating conjunction:** *\*Miss Brodie, but, had already fastened on Mary Macgregor...* *(Ungrammatical: a true coordinator cannot migrate inside the clause.)*
+
+This mobility is a quiet stylistic blessing. Placed at the beginning of a sentence, words like *however, besides,* and *consequently* often sound stiff, lecture-hall formal, or heavy-footed. Tucked inside the clause—after the subject, an opening adverb, or a verb—they soften their formality while throwing rhythmic spotlight onto whatever precedes them:
+
+> Invariably, *also*, the latest presents from Ramona’s admirers were displayed.
+>
+> —Saul Bellow, *Herzog*, p. 193.
+
+> He reflected, *however*, that Mrs. Struthers’s Sunday evenings were not like a ball, and that her guests, as if to minimise their delinquency, usually went early.
+>
+> —Edith Wharton, *The Age of Innocence*, p. 155.
+
+In Bellow, *Invariably* grabs first emphasis while *also* slips unobtrusively behind it as an ironic afterthought. In Wharton, inserting *however* right after *He reflected* mimics the pause of deliberate social calculation—far subtler than marching in with *However, he reflected that...*.
+
+Compare how initial and medial placement transform the tone of *indeed* in two contrasting passages:
+
+> *Indeed*, everyone who knew Matt recognized it and all our friends came to sympathize with him and with me and to see how we took our misfortune.
+>
+> —Joyce Cary, *Herself Surprised*, p. 56.
+
+> The hopeful attitudes are phenomena, *indeed*, about which we are today somewhat embarrassed: the culture’s youthful indiscretions and extravagances.
+>
+> —R. W. B. Lewis, *The American Adam*, p. 195.
+
+Cary’s narrator puts *Indeed* up front for warm, conversational affirmation. Lewis slides *indeed* after *phenomena*, producing a dry, rueful nod of concession that fits the analytical voice of cultural history.
+
+### Punctuation and Restraint
+
+Because conjunctive adverbs are grammatically *adverbs* rather than true coordinating conjunctions, they **cannot by themselves join two independent clauses with only a comma**. In standard edited prose, a conjunctive adverb linking two independent clauses inside one sentence requires a **semicolon** before the second clause (and is ordinarily set off by commas, except sometimes for brief connectors like *then* or *thus*):
+
+* *Comma splice:* The bridge was closed, *however*, traffic found another route.
+* *Standard punctuation:* The bridge was closed; *however*, traffic found another route. *(Or two separate sentences.)*
+
+A seasoned stylist may occasionally bend even this convention for expressive compression, as Robert Penn Warren does in an impassioned rhetorical question:
+
+> She was willing to die for him, *therefore* could he not live for her?
+>
+> —Robert Penn Warren, *World Enough and Time*, p. 367.
+
+Here, the comma allows the premise to surge directly into the inverted question (*could he not*), creating an urgent, informal parataxis that a semicolon would cool down. Even so, this is a calculated risk—one that most editors will challenge unless the rhythmic payoff is unmistakable.
+
+In practice, **overuse**, not mispunctuation, is the commonest fault with conjunctive adverbs. Because they carry both logical weight and rhythmic pause, too many *howevers, moreovers,* and *consequentlys* make prose sound creaky and over-engineered. Accomplished writers—essayists as well as novelists—use them sparingly, letting clear thought and simpler coordinators carry most of the transitions.
+
+---
+
+## 4. The Art of Coordination
+
+Having surveyed the tools of coordination, we can examine **coordination itself** as a way of shaping thought and prose rhythm. At the simplest grammatical level, coordination links structures of equal syntactic rank: words with words, phrases with phrases, independent clauses with independent clauses, or consecutive sentences begun with conjunctions. Yet the stylistic reality of coordination is far richer—and far subtler—than that bare definition suggests.
+
+### 4.1 Grammatical Parity vs. Logical Equality
+
+Handbooks often summarize the difference between Chapters 7 and 8 with a tidy formula: *coordination joins ideas of equal importance; subordination ranks ideas by importance*. That formula is only half true. Coordination establishes **grammatical parity**—it gives two elements the same syntactic footing—but it rarely guarantees **logical equality**.
+
+Even *and*, the purest and most neutral of coordinators, routinely absorbs rich logical meanings from context:
+
+* **Chronological sequence:** *She locked the office and walked to the station.* (Reversing the clauses reverses the event.)
+* **Cause and effect:** *He slipped on the wet marble and fractured his wrist.*
+* **Condition and consequence:** *Touch that wire and you will regret it.* (Meaning *If you touch that wire...*)
+* **Unexpected contrast:** *She rehearsed for six months and still forgot her opening line.*
+* **Duration or intensification:** *She talked and talked and talked. We went around and around.*
+
+The other coordinators are still more explicit: *but* and *yet* mark opposition or concession; *for* and *so* mark reason, inference, or result; *or* and *nor* mark choice, exclusion, or negative condition (*Leave now, or you will miss the train*).
+
+True equality of *both* grammatical rank and logical weight appears most consistently at the level of single words and short phrases—inventories where order scarcely matters:
+
+> The *raisins* and *almonds* and *figs* and *apples* and *oranges* and *chocolates* and *sweets* were now passed about the table and Aunt Julia invited all the guests to have either *port* or *sherry*.
+>
+> —James Joyce, "The Dead," *Dubliners*, p. 201.
+
+Move up to full clauses, however, and writers can exploit the gap between *grammatical parity* and *logical asymmetry* to devastating effect. Consider Joan Didion’s stark line near the opening of her memoir of sudden widowhood:
+
+> You sit down to dinner *and* life as you know it ends.
+>
+> —Joan Didion, *The Year of Magical Thinking* (2005), opening lines.
+
+Logically, sitting down to dinner and losing one’s husband could not be more unequal. A subordinate version (*Just as you sit down to dinner, life as you know it ends*) would cushion the shock by framing the meal as mere background time. By binding both clauses with a bare, unpunctuated *and*, Didion places ordinary domesticity and catastrophe on the exact same grammatical plane—forcing the reader to experience the speed with which grief turns an ordinary Tuesday into a boundary line between two worlds.
+
+### 4.2 A Spectrum of Coordination: Slack, Controlled, and Formal
+
+Because *and* can collect almost anything, coordination spans a broad stylistic spectrum—from the loose, tumbling syntax of unedited speech to the chiseled symmetry of formal rhetoric:
+
+```text
+  SLACK / ORAL                  CONTROLLED / MEDIATED                 FORMAL / SYMMETRICAL
+  (loose accumulation,          (narrative ease disciplined           (pervasive balance,
+   naïve or colloquial)          by rhythm and proportion)             oratorical precision)
+  ◄───────────────────────────────────────┼───────────────────────────────────────────►
+  Agee, Joyce (opening),            Steinbeck, Paton                       Lewisohn
+  Stein, Cozzens
+```
+
+#### Slack Coordination
+
+At the informal extreme lies **slack coordination**, in which *and* gathers items in loose temporal or associative succession without worrying about logical rank. Used deliberately, it brilliantly evokes a child’s breathless perspective or the unstudied flow of spoken storytelling—a technique Mark Twain perfected across *Adventures of Huckleberry Finn*:
+
+> And he and his father and mother and Catherine got in the front seat and his Grandpa Follet and Aunt Jessie and her baby and Jim-Wilson and Ettie Lou and Aunt Sadie and her baby got in the back seat and Uncle Ralph stood on the running board . . . and that was all there was room for, and . . .
+>
+> —James Agee, *A Death in the Family*, p. 171.
+
+Agee packs an entire extended family into a single sentence just as tightly as they pack into the automobile, letting the tumbling *and*s capture a young boy’s wide-eyed delight.
+
+Pushed to calculated eccentricity, slack coordination can even splice together grammatically mismatched elements—an adverbial phrase and a clause, a statement and a question, or a clause and an idiomatic fragment:
+
+> Once upon a time *and* a very good time it was there was a moocow coming down along the road. . . .
+>
+> —James Joyce, *A Portrait of the Artist as a Young Man*, p. 7.
+
+> The room was very full *and* who were they all?
+>
+> —Gertrude Stein, "The Autobiography of Alice B. Toklas," *Selected Writings of Gertrude Stein*, p. 12.
+
+> I realized then that I never had forgotten it, *and* a good thing too.
+>
+> —James Gould Cozzens, "Something about a Dollar," *Children and Others*, p. 104.
+
+Joyce mimics a father’s bedtime voice telling a story to a toddler; Stein snaps smoothly from observation to brisk curiosity without pausing for a period; Cozzens tosses in a crisp conversational tag (*and a good thing too*) where formal syntax would require a full clause. Outside such purposeful voices, however, slack coordination carries an obvious hazard: in expository or analytical writing, stringing disparate thoughts together with casual *and*s usually signals not artistic freedom, but unfinished thinking.
+
+#### Strict, Formal Symmetry
+
+At the opposite pole stands **formal coordination**, where grammatical equality is polished into pervasive rhetorical symmetry, each element paired deliberately with its partner:
+
+> The title sets the theme *and* tells the story. Civilization is disintegrated *and* meaning is disintegrated *and* despair *and* disillusion stalk the waste land of the world. Now Eliot undertook to delineate this disintegration of thoughts *and* things *and* processes by an analogous disintegration of speech *and* technique. Chaos of the world *and* the soul is set forth by the learned *and* calculated chaos of the poem’s method. . . . Men not ignoble have gone down before life in other ages *and* wandered in waste lands *and* taken refuge in some monastery or hermitage *either* of the soul *or* of the body *or* of both.
+>
+> —Ludwig Lewisohn, *Expression in America*, p. 587.
+
+Everything here is measured in matched pairs and triads (*sets the theme and tells the story*, *thoughts and things and processes*, *speech and technique*, *of the soul or of the body or of both*). The prose has undeniable oratorical sonority, yet it also demonstrates why sustained formal symmetry is rare in modern writing: kept up for too long, relentless balance calls attention to its own architecture and begins to feel staged.
+
+#### Controlled Coordination
+
+Most accomplished prose works in the broad middle ground, moderating the rambling freedom of loose coordination with deliberate pacing and syntactic control:
+
+> They plummeted a few feet *and* then little parachutes opened *and* drifted small packages silently *and* slowly downward toward the earth, *and* the planes raised their throttles *and* gained altitude, *and* then cut their throttles and circled again, *and* more of the little objects plummeted down, *and* then the planes turned *and* flew back in the direction from which they had come.
+>
+> —John Steinbeck, *The Moon Is Down*, p. 151.
+
+> He looked out of his clouded eyes at the faint steady lightning in the east. *But* he calmed himself, *and* took out the heavy maize cakes *and* the tea, *and* put them upon a stone. *And* he gave thanks, *and* broke the cakes *and* ate them, *and* drank of the tea. Then he gave himself over to deep *and* earnest prayer, *and*, after each petition, he raised his eyes *and* looked to the east. *And* the east lightened *and* lightened, till he knew that the time was not far off. *And* when he expected it, he rose to his feet *and* took off his hat *and* laid it down on the earth *and* clasped his hands before him. *And* while he stood there the sun rose in the east.
+>
+> —Alan Paton, *Cry, the Beloved Country*, p. 277.
+
+Steinbeck choreographs an entire aerial drop inside one sinuous sentence, using *and* and *and then* to track descent, ascent, circling, and departure as one continuous arc of motion. Paton draws on the rhythmic cadences of the King James Bible: short, dignified sentences opening with *And* break Stephen Kumalo’s vigil into solemn, ritual gestures—each action laid gently beside the next until the sun rises.
+
+### 4.3 Coordination as Cadence: The Grammar of Endings
+
+Alan Paton’s passage appears on the final page of *Cry, the Beloved Country*, and its placement is no coincidence. Across modern fiction—and even at the close of essays and nonfiction books—writers turn with striking frequency to **coordination** in their final paragraphs.
+
+Why does parataxis feel so right at the end of a work? **Subordination is an analytical instrument.** Words like *because, although, unless,* and *whereas* keep the mind actively sorting, judging, weighing causes, and defending hierarchies. At a book’s close, a writer often wants to release that analytical tension. Coordination steps back from argument and lets events simply stand side by side. Even when its rhythm is crafted with extreme care, the order it offers feels *aesthetic* and *resolving* rather than argumentative—conveying acceptance, stillness, continuity, or grief too deep for explanation.
+
+Observe how four writers harness concluding coordination for remarkably varied effects:
+
+* **Quiet domestic assurance.** At the end of *To Kill a Mockingbird*, Harper Lee reduces syntax to bedrock simplicity:
+
+  > He turned out the light *and* went into Jem’s room. He would be there all night, *and* he would be there when Jem waked up in the morning.
+  >
+  > —Harper Lee, *To Kill a Mockingbird*, closing lines.
+
+  The repeated *and*—especially the unhurried, reassuring cadence of *He would be there all night, and he would be there when Jem waked up*—mirrors Atticus Finch’s steady watchfulness. Any heavier subordination (*Although the night would be long, he planned to remain until...*) would destroy the hush.
+
+* **Sustained elegiac decrescendo.** Coordination can carry a slow, rhythmic fading out across multiple terminal paragraphs:
+
+  > *And* Kino drew back his arm *and* flung the pearl with all his might. Kino *and* Juana watch it go, winking *and* glimmering under the setting sun. They saw the little splash in the distance, *and* they stood side by side watching the place for a long time.
+  >
+  > *And* the pearl settled into the lovely green water *and* dropped toward the bottom. The waving branches of the algae called to it *and* beckoned to it. The lights on its surface were green *and* lovely. It settled down to the sand bottom among the fern-like plants. Above, the surface of the water was a green mirror. *And* the pearl lay on the floor of the sea. A crab scampering over the bottom raised a little cloud of sand, *and* when it settled the pearl was gone.
+  >
+  > *And* the music of the pearl drifted to a whisper *and* disappeared.
+  >
+  > —John Steinbeck, *The Pearl*, closing paragraphs.
+
+  Four sentence-initial *And*s toll like slow bells as the pearl sinks out of human tragedy and back into indifferent nature, until the final coordinate predicate (*drifted to a whisper and disappeared*) dissolves into silence.
+
+* **Mythic stillness in contemporary fiction.** Cormac McCarthy closes *The Road* after hundreds of pages of stark survival by remembering vanished mountain streams, resting his final sentence on a single, unpunctuated *and*:
+
+  > In the deep glens where they lived all things were older than man *and* they hummed of mystery.
+  >
+  > —Cormac McCarthy, *The Road* (2006), closing sentence.
+
+  No comma slows the turn, and no subordinator explains *why* age and mystery belong together. Placed simply side by side, antiquity and wonder become one indivisible fact.
+
+* **Shattering a coordinate calm.** Because an *and*-chain lulls the reader into expectations of release and resolution, a single adversative conjunction can cut all the deeper when it breaks the pattern. Watch James Baldwin’s closing paragraph in *Giovanni’s Room*:
+
+  > *And* at last I step out into the morning *and* I lock the door behind me. I cross the road *and* drop the keys into the old lady’s mailbox. *And* I look up the road, where a few people stand, men *and* women, waiting for the morning bus. They are very vivid beneath the awakening sky, *and* the horizon beyond them is beginning to flame. The morning weighs on my shoulders with the dreadful weight of hope *and* I take the blue envelope which Jacques has sent me *and* tear it slowly into many pieces, watching them dance in the wind, watching the wind carry them away. *Yet*, as I turn *and* begin walking toward the waiting people, the wind blows some of them back on me.
+  >
+  > —James Baldwin, *Giovanni’s Room*, closing lines.
+
+  Through nine *and*s, David performs the rituals of leaving the past behind—locking the door, dropping the keys, tearing the letter into scraps. The syntax promises absolution. Then the final sentence opens with ***Yet***, reversing the wind and refusing easy escape. That lone adversative conjunction owes its power entirely to the coordinate calm built ahead of it.
+
+* **Declarative finality in nonfiction.** The release from analytical subordination works just as compellingly at the close of an essay. Throughout "Stranger in the Village," James Baldwin builds dense, rigorously argued, heavily subordinated prose examining race, Europe, and American history. Then, in the final sentence, he drops all qualification and delivers two bare clauses bound by a single *and*:
+
+  > This world is white no longer, *and* it will never be white again.
+  >
+  > —James Baldwin, "Stranger in the Village," *Notes of a Native Son* (1955), closing sentence.
+
+  The argument is over. Moving from hypotaxis to austere parataxis converts analysis into historical verdict.
+
+---
+
+### Looking Ahead to Chapter 8
+
+As these examples show, coordination excels at parity, sequence, accumulation, balance, and resolution. Yet prose cannot live by parataxis alone. Whenever a writer must distinguish cause from coincidence, weigh a concession against a main claim, anchor an event precisely in time, or tuck qualifying detail into a secondary tier, equal grammatical footing is no longer enough. For the architecture of hierarchy and logical precision, we turn in Chapter 8 to **subordinators and dependent clauses**.
+
+---
+
+### Summary of Key Principles
+
+* **Syntactic identity matters.** Core coordinators (*and, or, but, nor*) link words, phrases, or clauses; *for* links only independent clauses; *yet* and *so* straddle coordination and adverbial connection. Unlike subordinators, coordinators cannot front a dependent clause ahead of its main clause—though they freely open independent sentences.
+* **Connectors shape tempo.** Standard *syndeton* signals tidy closure; *asyndeton* compresses, accelerates, or sharpens; *polysyndeton* slows, separates, and gives individual weight to each element.
+* **Intentional asyndeton is disciplined.** Omitting conjunctions between independent clauses works when clauses are brief, balanced, or mimetic; in long, discursive prose, bare commas degenerate into clumsy comma splices.
+* **Correlatives create logical suspension.** Precoordinators (*both, either, neither, not only*) lock the reader into an anticipated frame, enabling writers to manage complex material with crisp control.
+* **Conjunctive adverbs are mobile.** Moving *however, indeed,* or *besides* inside a clause softens formality and redirects emphasis—but because they are adverbs, not true coordinators, they require a semicolon or period when separating independent clauses in standard edited prose.
+* **Grammatical parity is not logical equality.** Coordination places ideas on equal syntactic footing even when their underlying logic is sequential, causal, or dramatically asymmetrical—and its freedom from analytical ranking makes it a premier instrument for narrative flow and concluding cadence.
+
+---
+
+### Exercises for Analysis and Revision
+
+1. **Diagnosing Asyndeton vs. Comma Splices.** Return to Kathleen Williams’s second sentence in Section 1.2 (*"The justice of Isis Church . . . not fully exploited elsewhere"*). Revise it in three ways: (a) using a coordinating conjunction, (b) using a conjunctive adverb with proper punctuation, and (c) tightening both clauses into crisp, parallel asyndeton. Compare how each version alters the precision and authority of the critical claim.
+2. **Testing the Series Triad.** Take a descriptive sentence of your own containing a standard three- or four-item series (`A, B, and C`). Rewrite it once as an **asyndetic** series and once as a **polysyndetic** series. Describe precisely how the shift alters pacing, emphasis, and emotional tone.
+3. **Shifting Conjunctive Adverbs.** Take Edith Wharton’s sentence from Section 3 (*"He reflected, however, that Mrs. Struthers’s Sunday evenings..."*). Move *however* to the very beginning of the sentence, then replace it with *but* at the start of the sentence. What is gained or lost in voice, rhythm, and emphasis in each version?
+4. **Correlative Control and Inversion.** Rewrite J. D. Salinger’s sentence from Section 2 (*"Not only were the furnishings old..."*) without the correlative *Not only . . . but* (using ordinary *and*-coordination instead). Note what happens to the sentence’s momentum, inversion, and coherence.
+5. **From Hypotaxis to Parataxis.** Draft a short concluding paragraph (four to six sentences) for a narrative or personal essay using mostly subordinate clauses (*because, although, when, while*). Then revise the paragraph to rely predominantly on controlled coordination. Observe how the shift from hypotaxis to parataxis changes the paragraph’s sense of closure.
